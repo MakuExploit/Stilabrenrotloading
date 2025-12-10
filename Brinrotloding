@@ -89,7 +89,7 @@ task.delay(7.5, function()
     Subtitle.ZIndex = 6
 
     local FeatureLabel = Instance.new("TextLabel", Frame)
-    FeatureLabel.Text = "Admin Command Script | Brainrot Spawner" -- CHANGED
+    FeatureLabel.Text = "Admin Command Script | Brainrot Spawner"
     FeatureLabel.TextColor3 = Color3.fromRGB(255, 200, 200)
     FeatureLabel.TextScaled = true
     FeatureLabel.Font = Enum.Font.GothamBold
@@ -129,16 +129,18 @@ task.delay(7.5, function()
         NumberSequenceKeypoint.new(1, 0.2)
     }
 
-    TweenService:Create(ProgressBar, TweenInfo.new(20), {Size = UDim2.new(1, 0, 1, 0)}):Play()
+    -- ⏳ **60-second progress bar**
+    TweenService:Create(ProgressBar, TweenInfo.new(60), {Size = UDim2.new(1, 0, 1, 0)}):Play()
 
-    task.delay(20, function()
+    -- ⏳ **Load real script after 60 seconds**
+    task.delay(60, function()
         Frame:Destroy()
 
         local msg1 = Instance.new("TextLabel", ScreenGui)
         msg1.AnchorPoint = Vector2.new(0.5, 0.5)
         msg1.Position = UDim2.new(0.5, 0, 0.5, 0)
         msg1.Size = UDim2.new(0, 500, 0, 50)
-        msg1.Text = "Make sure the private server link is correct for bypass" -- CHANGED
+        msg1.Text = "Make sure the private server link is correct for bypass"
         msg1.TextScaled = true
         msg1.Font = Enum.Font.GothamBold
         msg1.TextColor3 = Color3.new(1, 1, 1)
